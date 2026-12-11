@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enterprise Collections Analytics & Recovery Intelligence System</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Chart.js for responsive visuals -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+    <div class="dashboard-container">
+        <!-- Header -->
+        <header class="executive-header">
+            <div class="header-title">
+                <h1>Enterprise Collections & Recovery Intelligence System</h1>
+                <p class="subtitle">12-Month Performance Audit, Forensic Analysis & ₹10 Cr Capital Allocation Model</p>
+            </div>
+            <div class="header-badge">
+                <span class="badge-tag">STATUS: DATA AUDIT COMPLETE</span>
+                <span class="badge-author">Analytics Engineering Portfolio</span>
+            </div>
+        </header>
+
+        <!-- 60-Second Executive Summary Alert -->
+        <section class="ceo-summary-banner">
+            <div class="summary-icon">⚡</div>
+            <div class="summary-text">
+                <h3>60-Second CEO Decision Summary</h3>
+                <p>
+                    <strong>The 11% MoM Improvement Claim is FALSE.</strong> Raw reporting was artificially inflated by
+                    <strong>₹64.2 Cr in duplicate payment retries</strong>. Actual clean recovery <strong>declined
+                        -17.9%</strong> from Jan to Jul 2026.
+                    <br><strong>Capital Deployment Recommendation:</strong> Invest the <strong>₹10 Cr in Option 4:
+                        Better Borrower Targeting (Uplift ML)</strong> to deliver <strong>₹36.4 Cr/yr incremental
+                        recovery (35.4x ROI, 12-day break-even)</strong>.
+                </p>
+            </div>
+        </section>
+
+        <!-- KPI Cards Grid -->
+        <section class="kpi-grid">
+            <div class="kpi-card danger">
+                <div class="kpi-label">Reported vs Real Trend</div>
+                <div class="kpi-value">-17.9%</div>
+                <div class="kpi-sub">Clean Recovery Decay (Jan vs Jul)</div>
+            </div>
+            <div class="kpi-card warning">
+                <div class="kpi-label">Overreported Recovery</div>
+                <div class="kpi-value">₹64.2 Cr</div>
+                <div class="kpi-sub">Cumulative Duplicate Payment Retries</div>
+            </div>
+            <div class="kpi-card info">
+                <div class="kpi-label">Strategy Shift Effect (v2)</div>
+                <div class="kpi-value">-₹140.88</div>
+                <div class="kpi-sub">Net DiD Monthly Drop / Account</div>
+            </div>
+            <div class="kpi-card success">
+                <div class="kpi-label">Recommended ₹10 Cr Deployment</div>
+                <div class="kpi-value">35.4x ROI</div>
+                <div class="kpi-sub">Option 4: Borrower Targeting (Uplift ML)</div>
+            </div>
+        </section>
+
+        <!-- Main Visualizations Grid -->
+        <section class="charts-grid">
+            <!-- Chart 1: Reported vs Actual Recovery -->
+            <div class="chart-card">
+                <div class="chart-header">
+                    <h3>Reported (Raw) vs Deduplicated (Golden) Monthly Recovery</h3>
+                    <span class="chart-tag">Myth vs Reality</span>
+                </div>
+                <div class="chart-body">
+                    <canvas id="recoveryTrendChart"></canvas>
+                </div>
+            </div>
+
+            <!-- Chart 2: Capital Allocation Matrix -->
+            <div class="chart-card">
+                <div class="chart-header">
+                    <h3>₹10 Cr Investment ROI Comparison Across 6 Areas</h3>
+                    <span class="chart-tag">Decision Framework</span>
+                </div>
+                <div class="chart-body">
+                    <canvas id="investmentRoiChart"></canvas>
+                </div>
+            </div>
+        </section>
+
+        <!-- Investment Options Table -->
+        <section class="table-section">
+            <div class="section-title">
+                <h3>Capital Allocation Decision Framework (₹10 Cr Investment)</h3>
+            </div>
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Investment Area</th>
+                            <th>Cost</th>
+                            <th>Expected Incremental Recovery</th>
+                            <th>Expected ROI</th>
+                            <th>Break-even</th>
+                            <th>Confidence & Decision</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr class="recommended-row">
+                            <td><strong>Option 4: Better Borrower Targeting (Uplift ML)</strong></td>
+                            <td>₹10.0 Cr</td>
+                            <td><strong>₹36.4 Cr / yr (+18.2%)</strong></td>
+                            <td><strong>35.4x</strong></td>
+                            <td><strong>0.4 Months (12 days)</strong></td>
+                            <td><span class="status-pill recommended">RECOMMENDED (Rank #1)</span></td>
+                        </tr>
+                        <tr>
+                            <td>Option 3: AI Voice Automation</td>
+                            <td>₹10.0 Cr</td>
+                            <td>₹29.0 Cr / yr (+14.5%)</td>
+                            <td>28.0x</td>
+                            <td>0.5 Months</td>
+                            <td><span class="status-pill strong">Strong Option (Rank #2)</span></td>
+                        </tr>
+                        <tr>
+                            <td>Option 5: WhatsApp / Digital Engagement</td>
+                            <td>₹10.0 Cr</td>
+                            <td>₹22.0 Cr / yr (+11.0%)</td>
+                            <td>21.0x</td>
+                            <td>0.6 Months</td>
+                            <td><span class="status-pill moderate">Moderate Option (Rank #3)</span></td>
+                        </tr>
+                        <tr>
+                            <td>Option 6: Field Operations Expansion</td>
+                            <td>₹10.0 Cr</td>
+                            <td>₹16.0 Cr / yr (+8.0%)</td>
+                            <td>15.0x</td>
+                            <td>0.9 Months</td>
+                            <td><span class="status-pill low">Low Feasibility (Rank #4)</span></td>
+                        </tr>
+                        <tr>
+                            <td>Option 2: Collection Agents Headcount</td>
+                            <td>₹10.0 Cr</td>
+                            <td>₹10.0 Cr / yr (+5.0%)</td>
+                            <td>9.0x</td>
+                            <td>1.5 Months</td>
+                            <td><span class="status-pill avoid">Avoid (High Friction)</span></td>
+                        </tr>
+                        <tr>
+                            <td>Option 1: Telephony Infrastructure</td>
+                            <td>₹10.0 Cr</td>
+                            <td>₹7.0 Cr / yr (+3.5%)</td>
+                            <td>6.0x</td>
+                            <td>2.1 Months</td>
+                            <td><span class="status-pill avoid">Avoid (Lowest Yield)</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="dashboard-footer">
+            <p>CredResolve Collections Analytics & Production System • Built for CEO Decision Optimization</p>
+        </footer>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>

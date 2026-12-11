@@ -1,0 +1,18 @@
+# Python & OS
+__pycache__/
+*.pyc
+.DS_Store
+*.tmp
+.ipynb_checkpoints/
+
+# Virtual Environment
+venv/
+env/
+.env
+
+# Large temporary binary files (Optional: keep debt_recovery_analytics.db if submitting sqlite db)
+# *.db
+
+
+#Ignore vscode AI rules
+.github\instructions\codacy.instructions.md
